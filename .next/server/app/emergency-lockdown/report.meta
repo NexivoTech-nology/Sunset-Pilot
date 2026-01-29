@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/emergency-lockdown/layout,_N_T_/emergency-lockdown/report/layout,_N_T_/emergency-lockdown/report/page,_N_T_/emergency-lockdown/report"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/emergency-lockdown/report/__PAGE__",
+    "/emergency-lockdown/report",
+    "/emergency-lockdown",
+    "/_index",
+    "/_head"
+  ]
+}

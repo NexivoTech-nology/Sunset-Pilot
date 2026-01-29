@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/logbook/layout,_N_T_/logbook/page,_N_T_/logbook"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/logbook/__PAGE__",
+    "/logbook",
+    "/_index",
+    "/_head"
+  ]
+}
